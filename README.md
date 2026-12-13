@@ -1,6 +1,6 @@
-# Aadhytmika Trusts
+# Vaareeswara
 
-Website for Aadhytmika Trusts.
+Website for Vaareeswara Aadhytmika Trust.
 
 ## Local preview
 
