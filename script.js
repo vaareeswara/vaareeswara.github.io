@@ -18,10 +18,12 @@ nav.querySelectorAll('a').forEach((link) => {
 });
 
 const form = document.querySelector('.contact-form');
-form.addEventListener('submit', (event) => {
-  event.preventDefault();
-  const button = form.querySelector('button');
-  button.innerHTML = 'Message received <span>✓</span>';
-  button.disabled = true;
-  form.reset();
-});
+if (form) {
+  form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const button = form.querySelector('button');
+    button.innerHTML = 'Message received <span>✓</span>';
+    button.disabled = true;
+    form.reset();
+  });
+}

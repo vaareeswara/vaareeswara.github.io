@@ -108,6 +108,8 @@ footer { height: 130px; background: var(--paper); color: var(--ink); border-top:
 footer > p { color: #777165; font-family: "Cormorant Garamond", serif; }
 .footer-links { display: flex; gap: 24px; font-size: 12px; }
 .menu-toggle span { display: block; width: 24px; height: 2px; background: var(--ink); margin: 5px; }
+.coming-soon { min-height: 320px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; background: #ffffff; border-top: 1px solid #eeeeee; }
+.coming-soon h2 { margin-top: 12px; }
 @media (max-width: 900px) {
   .site-header { height: 78px; }
   .brand-mark { width: 42px; height: 42px; }
