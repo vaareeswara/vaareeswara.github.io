@@ -1,7 +1,7 @@
 :root {
   --ink: #1d1b17;
-  --cream: #f8f6ef;
-  --paper: #fdfcf8;
+  --cream: #ffffff;
+  --paper: #ffffff;
   --gold: #c7a14a;
   --gold-light: #dec994;
   --green: #17372f;
@@ -13,7 +13,7 @@ body { margin: 0; font-family: "DM Sans", sans-serif; color: var(--ink); backgro
 body.menu-open { overflow: hidden; }
 a { color: inherit; text-decoration: none; }
 img { display: block; width: 100%; }
-.site-header { height: 92px; padding: 0 5.5%; display: flex; align-items: center; position: absolute; z-index: 20; width: 100%; color: var(--ink); background: rgba(253,252,248,.96); border-bottom: 1px solid #e8e2d3; }
+.site-header { height: 92px; padding: 0 5.5%; display: flex; align-items: center; position: absolute; z-index: 20; width: 100%; color: var(--ink); background: rgba(255,255,255,.96); border-bottom: 1px solid #eeeeee; }
 .brand { display: flex; align-items: center; gap: 11px; }
 .brand-mark { width: 48px; height: 48px; border: 1px solid currentColor; border-radius: 50%; display: grid; place-items: center; }
 .brand-mark img { width: 38px; height: 38px; object-fit: contain; border-radius: 50%; }
@@ -29,7 +29,7 @@ img { display: block; width: 100%; }
 .menu-toggle { display: none; border: 0; background: none; }
 .hero { min-height: 760px; height: 92vh; max-height: 920px; position: relative; color: var(--ink); display: flex; align-items: center; }
 .hero-image { position: absolute; inset: 0; background: url("https://images.unsplash.com/photo-1606293926249-edc3d82b0d4e?auto=format&fit=crop&w=2000&q=88") center 58%/cover no-repeat; }
-.hero-shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(253,252,248,.96) 0%, rgba(253,252,248,.82) 48%, rgba(253,252,248,.25) 100%), linear-gradient(0deg, rgba(253,252,248,.68), transparent 35%); }
+.hero-shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(255,255,255,.96) 0%, rgba(255,255,255,.82) 48%, rgba(255,255,255,.25) 100%), linear-gradient(0deg, rgba(255,255,255,.68), transparent 35%); }
 .hero-copy { position: relative; z-index: 2; width: 58%; margin-left: 9%; padding-top: 40px; }
 .eyebrow { text-transform: uppercase; letter-spacing: .25em; font-size: 10px; font-weight: 600; display: flex; align-items: center; gap: 12px; }
 .eyebrow span { width: 38px; height: 1px; background: var(--gold-light); }
@@ -62,7 +62,7 @@ img { display: block; width: 100%; }
 .about-quote { margin-top: 34px; border-left: 1px solid #d2c7ac; padding: 5px 0 5px 28px; }
 .quote-mark { color: var(--gold); font-family: serif; font-size: 42px; line-height: 1; }
 .about-quote blockquote { font-family: "Cormorant Garamond", serif; font-size: 22px; line-height: 1.35; margin: 10px 0; }
-.work { background: #f8f6ef; }
+.work { background: #ffffff; }
 .work-heading { display: flex; justify-content: space-between; align-items: end; margin-bottom: 48px; }
 .work-heading > p { max-width: 360px; color: #716d61; line-height: 1.7; font-size: 14px; }
 .work-grid { display: grid; grid-template-columns: 1.35fr 1fr 1fr; gap: 16px; }
@@ -94,7 +94,7 @@ img { display: block; width: 100%; }
 .donate .eyebrow { justify-content: center; }
 .donate h2 { max-width: 760px; margin: 20px auto 20px; }
 .donate > p:not(.eyebrow) { max-width: 560px; margin: 0 auto 32px; color: #6e695d; line-height: 1.7; }
-.contact { display: grid; grid-template-columns: 38% 62%; background: #f8f6ef; }
+.contact { display: grid; grid-template-columns: 38% 62%; background: #ffffff; }
 .contact-form { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
 .contact-form label { display: flex; flex-direction: column; gap: 8px; }
 .contact-form label.full { grid-column: 1/-1; }
@@ -131,7 +131,7 @@ footer > p { color: #777165; font-family: "Cormorant Garamond", serif; }
 @media (max-width: 620px) {
   .hero { height: 720px; }
   .hero-image { background-position: 62% center; }
-  .hero-shade { background: linear-gradient(90deg, rgba(253,252,248,.94), rgba(253,252,248,.72)); }
+  .hero-shade { background: linear-gradient(90deg, rgba(255,255,255,.94), rgba(255,255,255,.72)); }
   .hero-copy { width: 88%; }
   .hero h1 { font-size: 52px; }
   .hero-lead { font-size: 17px; }
