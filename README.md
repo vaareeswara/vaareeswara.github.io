@@ -1,6 +1,6 @@
 # Vaareeswara
 
-Website for Vaareeswara Aadhytmika Trust.
+Website for Vaareeswara.
 
 ## Local preview
 
