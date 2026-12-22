@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=work-carousel">
 </head>
 <body>
   <header class="site-header" id="top">
@@ -49,27 +49,43 @@
           <a class="text-link" href="about.html"><span class="play-icon">▶</span> Our story</a>
         </div>
       </div>
-      <aside class="initiative-panel" id="work" aria-labelledby="initiatives-title" tabindex="0">
-        <p class="eyebrow dark"><span></span> Our Work</p>
-        <h2 id="initiatives-title">Service through action</h2>
-        <ul class="initiative-rail">
-          <li class="initiative-card">
-            <h3>Renovation of Temples</h3>
-          </li>
-          <li class="initiative-card">
-            <h3>Renovation of Ponds</h3>
-          </li>
-          <li class="initiative-card">
-            <h3>Conducting Free Sessions on “Daily Pooja Processes”</h3>
-          </li>
-          <li class="initiative-card">
-            <h3>Free Yoga Sessions</h3>
-          </li>
-          <li class="initiative-card">
-            <h3>Helping Hands for Free Education</h3>
-          </li>
-        </ul>
-      </aside>
+    </section>
+
+    <section class="work-section section" id="work" aria-labelledby="work-title">
+      <div class="work-heading">
+        <div>
+          <p class="eyebrow dark"><span></span> Our Work</p>
+          <h2 id="work-title">Service through action</h2>
+        </div>
+      </div>
+      <div class="work-carousel">
+        <div class="work-track" id="work-track" tabindex="0" aria-label="Our Work activities">
+          <article class="work-slide" aria-roledescription="slide">
+            <div class="work-photo-placeholder" role="img" aria-label="Photo">Photo</div>
+            <div class="work-slide-copy"><h3>Renovation of Temples</h3></div>
+          </article>
+          <article class="work-slide" aria-roledescription="slide">
+            <div class="work-photo-placeholder" role="img" aria-label="Photo">Photo</div>
+            <div class="work-slide-copy"><h3>Renovation of Ponds</h3></div>
+          </article>
+          <article class="work-slide" aria-roledescription="slide">
+            <div class="work-photo-placeholder" role="img" aria-label="Photo">Photo</div>
+            <div class="work-slide-copy"><h3>Conducting Free Sessions on “Daily Pooja Processes”</h3></div>
+          </article>
+          <article class="work-slide" aria-roledescription="slide">
+            <div class="work-photo-placeholder" role="img" aria-label="Photo">Photo</div>
+            <div class="work-slide-copy"><h3>Free Yoga Sessions</h3></div>
+          </article>
+          <article class="work-slide" aria-roledescription="slide">
+            <div class="work-photo-placeholder" role="img" aria-label="Photo">Photo</div>
+            <div class="work-slide-copy"><h3>Helping Hands for Free Education</h3></div>
+          </article>
+        </div>
+        <div class="work-controls" aria-label="Carousel controls">
+          <button class="work-control" type="button" data-work-prev aria-label="Previous activity" title="Previous activity" disabled>←</button>
+          <button class="work-control" type="button" data-work-next aria-label="Next activity" title="Next activity">→</button>
+        </div>
+      </div>
     </section>
 
     <section class="home-about section" id="about">
@@ -175,6 +191,6 @@
     <p>Spirituality · Seva · Community</p>
     <div class="footer-links"><a href="about.html">About</a><a href="index.html#work">Our Work</a><a href="index.html#contact">Be in Touch</a></div>
   </footer>
-  <script src="script.js"></script>
+  <script src="script.js?v=work-carousel"></script>
 </body>
 </html>
