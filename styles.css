@@ -126,6 +126,19 @@ footer > p { color: #777165; font-family: "Cormorant Garamond", serif; }
 .member-photo { aspect-ratio: 4 / 5; display: grid; place-items: center; background: #f4f3ef; color: #837d70; font-size: 12px; }
 .member-profile h3 { margin: 14px 0 5px; font-family: "Cormorant Garamond", serif; font-size: 24px; font-weight: 600; }
 .member-profile p { margin: 0; color: #777165; font-size: 13px; }
+.about-page { padding: 154px 8% 100px; background: #fff; }
+.about-content { max-width: 900px; margin: 0 auto; }
+.about-heading h1 { margin: 24px 0 28px; font-family: "Cormorant Garamond", serif; font-size: 72px; line-height: .96; font-weight: 600; }
+.about-purpose { max-width: 850px; color: #514d43; font-family: "Cormorant Garamond", serif; font-size: 25px; line-height: 1.55; }
+.about-content section { margin-top: 54px; padding-top: 32px; border-top: 1px solid #e8e2d3; }
+.about-content h2 { margin: 0 0 22px; font-family: "Cormorant Garamond", serif; font-size: 42px; line-height: 1.1; }
+.about-content h3 { margin: 30px 0 10px; font-family: "Cormorant Garamond", serif; font-size: 30px; line-height: 1.2; }
+.about-content p { max-width: 790px; color: #5e594e; font-size: 15px; line-height: 1.8; }
+.about-content .about-verse { margin: 18px 0 3px; color: #806729; font-family: "Cormorant Garamond", serif; font-size: 26px; line-height: 1.5; }
+.about-content .about-transliteration { margin: 0 0 4px; color: #806729; font-family: "Cormorant Garamond", serif; font-size: 21px; font-style: italic; }
+.about-content .about-translation { margin-top: 0; font-style: italic; }
+.about-walk { margin-bottom: 0; }
+.about-content .about-closing { margin-top: 28px; color: #806729; font-family: "Cormorant Garamond", serif; font-size: 25px; }
 @media (max-width: 900px) {
   .site-header { height: 78px; }
   .brand-mark { width: 42px; height: 42px; }
@@ -150,6 +163,15 @@ footer > p { color: #777165; font-family: "Cormorant Garamond", serif; }
   .main-nav { background: var(--paper); color: var(--ink); }
 }
 @media (max-width: 620px) {
+  .about-page { padding: 122px 6% 72px; }
+  .about-heading h1 { font-size: 48px; }
+  .about-purpose { font-size: 21px; }
+  .about-content section { margin-top: 40px; padding-top: 26px; }
+  .about-content h2 { font-size: 36px; }
+  .about-content h3 { font-size: 26px; }
+  .about-content .about-verse { font-size: 22px; }
+  .about-content .about-transliteration { font-size: 19px; }
+  .about-content .about-closing { font-size: 22px; }
   .hero { height: 720px; }
   .hero-image { background-position: 62% center; }
   .hero-shade { background: linear-gradient(90deg, rgba(255,255,255,.94), rgba(255,255,255,.72)); }
