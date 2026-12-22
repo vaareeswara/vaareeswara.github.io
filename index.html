@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=work-carousel">
+  <link rel="stylesheet" href="styles.css?v=home-initiatives">
 </head>
 <body>
   <header class="site-header" id="top">
@@ -45,47 +45,42 @@
         <h1 id="hero-title">A sacred path to<br><em>serve humanity.</em></h1>
         <p class="hero-lead">Rooted in timeless values, we create pathways for spiritual growth, compassionate service, and lasting community wellbeing.</p>
         <div class="hero-actions">
-          <a class="button button-gold" href="#work">Discover our work <span>→</span></a>
+          <a class="button button-gold" href="#home-initiatives">Discover our work <span>→</span></a>
           <a class="text-link" href="about.html"><span class="play-icon">▶</span> Our story</a>
         </div>
       </div>
-    </section>
-
-    <section class="work-section section" id="work" aria-labelledby="work-title">
-      <div class="work-heading">
-        <div>
-          <p class="eyebrow dark"><span></span> Our Work</p>
-          <h2 id="work-title">Service through action</h2>
+      <aside class="home-activities" id="home-initiatives" aria-labelledby="home-initiatives-title">
+        <p class="eyebrow dark"><span></span> Home Initiatives</p>
+        <h2 id="home-initiatives-title">Service through action</h2>
+        <div class="work-carousel" aria-roledescription="carousel">
+          <div class="work-track" id="work-track" tabindex="0" aria-label="Home initiatives">
+            <article class="work-slide" aria-roledescription="slide">
+              <div class="work-photo-placeholder" role="img" aria-label="Photo">Photo</div>
+              <h3>Renovation of Temples</h3>
+            </article>
+            <article class="work-slide" aria-roledescription="slide">
+              <div class="work-photo-placeholder" role="img" aria-label="Photo">Photo</div>
+              <h3>Renovation of Ponds</h3>
+            </article>
+            <article class="work-slide" aria-roledescription="slide">
+              <div class="work-photo-placeholder" role="img" aria-label="Photo">Photo</div>
+              <h3>Conducting Free Sessions on “Daily Pooja Processes”</h3>
+            </article>
+            <article class="work-slide" aria-roledescription="slide">
+              <div class="work-photo-placeholder" role="img" aria-label="Photo">Photo</div>
+              <h3>Free Yoga Sessions</h3>
+            </article>
+            <article class="work-slide" aria-roledescription="slide">
+              <div class="work-photo-placeholder" role="img" aria-label="Photo">Photo</div>
+              <h3>Helping Hands for Free Education</h3>
+            </article>
+          </div>
+          <div class="work-controls" aria-label="Carousel controls">
+            <button class="work-control" type="button" data-work-prev aria-label="Previous initiative" title="Previous initiative">←</button>
+            <button class="work-control" type="button" data-work-next aria-label="Next initiative" title="Next initiative">→</button>
+          </div>
         </div>
-      </div>
-      <div class="work-carousel">
-        <div class="work-track" id="work-track" tabindex="0" aria-label="Our Work activities">
-          <article class="work-slide" aria-roledescription="slide">
-            <div class="work-photo-placeholder" role="img" aria-label="Photo">Photo</div>
-            <div class="work-slide-copy"><h3>Renovation of Temples</h3></div>
-          </article>
-          <article class="work-slide" aria-roledescription="slide">
-            <div class="work-photo-placeholder" role="img" aria-label="Photo">Photo</div>
-            <div class="work-slide-copy"><h3>Renovation of Ponds</h3></div>
-          </article>
-          <article class="work-slide" aria-roledescription="slide">
-            <div class="work-photo-placeholder" role="img" aria-label="Photo">Photo</div>
-            <div class="work-slide-copy"><h3>Conducting Free Sessions on “Daily Pooja Processes”</h3></div>
-          </article>
-          <article class="work-slide" aria-roledescription="slide">
-            <div class="work-photo-placeholder" role="img" aria-label="Photo">Photo</div>
-            <div class="work-slide-copy"><h3>Free Yoga Sessions</h3></div>
-          </article>
-          <article class="work-slide" aria-roledescription="slide">
-            <div class="work-photo-placeholder" role="img" aria-label="Photo">Photo</div>
-            <div class="work-slide-copy"><h3>Helping Hands for Free Education</h3></div>
-          </article>
-        </div>
-        <div class="work-controls" aria-label="Carousel controls">
-          <button class="work-control" type="button" data-work-prev aria-label="Previous activity" title="Previous activity" disabled>←</button>
-          <button class="work-control" type="button" data-work-next aria-label="Next activity" title="Next activity">→</button>
-        </div>
-      </div>
+      </aside>
     </section>
 
     <section class="home-about section" id="about">
@@ -168,6 +163,11 @@
       </div>
     </section>
 
+    <section class="coming-soon section" id="work">
+      <p class="eyebrow dark"><span></span> Our Work</p>
+      <h2>Coming Soon</h2>
+    </section>
+
     <section class="coming-soon section" id="events">
       <p class="eyebrow dark"><span></span> Events</p>
       <h2>Coming Soon</h2>
@@ -191,6 +191,6 @@
     <p>Spirituality · Seva · Community</p>
     <div class="footer-links"><a href="about.html">About</a><a href="index.html#work">Our Work</a><a href="index.html#contact">Be in Touch</a></div>
   </footer>
-  <script src="script.js?v=work-carousel"></script>
+  <script src="script.js?v=home-initiatives"></script>
 </body>
 </html>

@@ -33,20 +33,17 @@ if (workTrack) {
   const workSlides = [...workTrack.querySelectorAll('.work-slide')];
   const previousWorkButton = document.querySelector('[data-work-prev]');
   const nextWorkButton = document.querySelector('[data-work-next]');
+  const workCarousel = document.querySelector('.work-carousel');
+  let autoAdvanceTimer;
 
   const currentWorkSlide = () => Math.min(
     workSlides.length - 1,
     Math.max(0, Math.round(workTrack.scrollLeft / workTrack.clientWidth))
   );
 
-  const updateWorkButtons = () => {
-    const activeSlide = currentWorkSlide();
-    previousWorkButton.disabled = activeSlide === 0;
-    nextWorkButton.disabled = activeSlide === workSlides.length - 1;
-  };
-
   const scrollToWorkSlide = (slideIndex) => {
-    workTrack.scrollTo({ left: slideIndex * workTrack.clientWidth, behavior: 'smooth' });
+    const wrappedIndex = (slideIndex + workSlides.length) % workSlides.length;
+    workTrack.scrollTo({ left: wrappedIndex * workTrack.clientWidth, behavior: 'smooth' });
   };
 
   previousWorkButton.addEventListener('click', () => {
@@ -55,7 +52,24 @@ if (workTrack) {
   nextWorkButton.addEventListener('click', () => {
     scrollToWorkSlide(currentWorkSlide() + 1);
   });
-  workTrack.addEventListener('scroll', () => window.requestAnimationFrame(updateWorkButtons));
-  window.addEventListener('resize', updateWorkButtons);
-  updateWorkButtons();
+
+  const pauseAutoAdvance = () => window.clearInterval(autoAdvanceTimer);
+  const startAutoAdvance = () => {
+    pauseAutoAdvance();
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches && !workCarousel.matches(':hover') && !workCarousel.contains(document.activeElement)) {
+      autoAdvanceTimer = window.setInterval(() => {
+        scrollToWorkSlide(currentWorkSlide() + 1);
+      }, 3000);
+    }
+  };
+
+  workCarousel.addEventListener('mouseenter', pauseAutoAdvance);
+  workCarousel.addEventListener('mouseleave', startAutoAdvance);
+  workCarousel.addEventListener('focusin', pauseAutoAdvance);
+  workCarousel.addEventListener('focusout', (event) => {
+    if (!workCarousel.contains(event.relatedTarget)) startAutoAdvance();
+  });
+  workCarousel.addEventListener('pointerdown', pauseAutoAdvance);
+  workCarousel.addEventListener('pointerup', startAutoAdvance);
+  startAutoAdvance();
 }
