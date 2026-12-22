@@ -32,8 +32,6 @@ img { display: block; width: 100%; }
 .nav-dropdown-menu { position: absolute; top: calc(100% + 15px); left: -18px; min-width: 190px; padding: 8px 0; background: #fff; border: 1px solid #eeeeee; box-shadow: 0 8px 24px rgba(29,27,23,.1); }
 .nav-dropdown-menu a { display: block; padding: 11px 18px; }
 .nav-dropdown-menu a:hover { background: #f7f5ef; }
-.header-donate { border: 1px solid #d2c7ac; padding: 13px 18px; font-size: 13px; }
-.header-donate span { margin-left: 14px; color: var(--gold-light); }
 .menu-toggle { display: none; border: 0; background: none; }
 .hero { min-height: 760px; height: 92vh; max-height: 920px; position: relative; color: var(--ink); display: flex; align-items: center; }
 .hero-image { position: absolute; inset: 0; background: url("https://images.unsplash.com/photo-1606293926249-edc3d82b0d4e?auto=format&fit=crop&w=2000&q=88") center 58%/cover no-repeat; }
@@ -63,7 +61,7 @@ img { display: block; width: 100%; }
 .section { padding: 110px 9%; }
 .about { display: grid; grid-template-columns: 1fr 1fr 240px; gap: 7%; align-items: start; background: var(--paper); }
 .section h2 { font-size: 64px; line-height: .95; letter-spacing: -.035em; margin: 20px 0 0; }
-.about h2 em, .work h2 em, .donate h2 em { color: #9d7d37; }
+.about h2 em, .work h2 em { color: #9d7d37; }
 .about-copy { padding-top: 44px; }
 .about-copy p { color: #686459; line-height: 1.8; font-size: 15px; }
 .text-arrow { display: inline-flex; gap: 25px; margin-top: 18px; border-bottom: 1px solid #b9ae92; padding-bottom: 7px; font-size: 13px; }
@@ -98,10 +96,6 @@ img { display: block; width: 100%; }
 .event-item h3 { font-family: "Cormorant Garamond", serif; font-size: 25px; margin: 0 0 7px; }
 .event-item div span { color: #777165; font-size: 11px; }
 .event-item > a { width: 38px; height: 38px; border: 1px solid #bdb493; display: grid; place-items: center; }
-.donate { background: var(--paper); }
-.donate .eyebrow { justify-content: center; }
-.donate h2 { max-width: 760px; margin: 20px auto 20px; }
-.donate > p:not(.eyebrow) { max-width: 560px; margin: 0 auto 32px; color: #6e695d; line-height: 1.7; }
 .contact { display: grid; grid-template-columns: 38% 62%; background: #ffffff; }
 .contact-form { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
 .contact-form label { display: flex; flex-direction: column; gap: 8px; }
@@ -123,7 +117,7 @@ footer > p { color: #777165; font-family: "Cormorant Garamond", serif; }
 .members-heading h2 { margin-top: 14px; }
 .members-grid { display: flex; flex-wrap: nowrap; gap: 20px; overflow-x: auto; padding-bottom: 16px; scroll-snap-type: x mandatory; }
 .member-profile { flex: 0 0 clamp(170px, 16vw, 205px); min-width: 0; scroll-snap-align: start; }
-.member-photo { aspect-ratio: 4 / 5; display: grid; place-items: center; background: #f4f3ef; color: #837d70; font-size: 12px; }
+.member-photo { aspect-ratio: 4 / 5; display: grid; place-items: center; background: #f4f3ef; color: #837d70; font-size: 12px; object-fit: cover; }
 .member-profile h3 { margin: 14px 0 5px; font-family: "Cormorant Garamond", serif; font-size: 24px; font-weight: 600; }
 .member-profile p { margin: 0; color: #777165; font-size: 13px; }
 .about-page { padding: 154px 8% 100px; background: #fff; }
@@ -145,7 +139,6 @@ footer > p { color: #777165; font-family: "Cormorant Garamond", serif; }
   .brand-mark { width: 42px; height: 42px; }
   .brand-name { font-size: 20px; }
   .menu-toggle { display: block; margin-left: auto; z-index: 30; }
-  .header-donate { display: none; }
   .main-nav { display: none; position: fixed; inset: 0; background: #17372f; flex-direction: column; justify-content: center; align-items: center; font-size: 24px; }
   .main-nav.open { display: flex; }
   .nav-dropdown { text-align: center; }
