@@ -112,6 +112,12 @@ footer > p { color: #777165; font-family: "Cormorant Garamond", serif; }
 .menu-toggle span { display: block; width: 24px; height: 2px; background: var(--ink); margin: 5px; }
 .coming-soon { min-height: 320px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; background: #ffffff; border-top: 1px solid #eeeeee; }
 .coming-soon h2 { margin-top: 12px; }
+.contact-section { min-height: 430px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; border-top: 1px solid #eeeeee; }
+.contact-section .eyebrow { justify-content: center; }
+.contact-section h2 { margin: 18px 0 10px; }
+.contact-section > p:not(.eyebrow) { max-width: 600px; margin: 8px auto; color: #5e594e; line-height: 1.7; }
+.contact-email a { color: #806729; text-decoration: underline; text-underline-offset: 4px; }
+.contact-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-top: 24px; }
 .home-about { min-height: 430px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; border-top: 1px solid #eeeeee; }
 .home-about .eyebrow { justify-content: center; }
 .home-about h2 { max-width: 780px; margin: 18px 0; }
