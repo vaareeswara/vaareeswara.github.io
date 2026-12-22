@@ -112,7 +112,7 @@ footer > p { color: #777165; font-family: "Cormorant Garamond", serif; }
 .menu-toggle span { display: block; width: 24px; height: 2px; background: var(--ink); margin: 5px; }
 .coming-soon { min-height: 320px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; background: #ffffff; border-top: 1px solid #eeeeee; }
 .coming-soon h2 { margin-top: 12px; }
-.home-activities { position: relative; z-index: 2; align-self: center; width: 100%; padding: 22px; background: rgba(255,255,255,.96); border: 1px solid #e8e2d3; box-shadow: 0 12px 40px rgba(29,27,23,.08); }
+.home-activities { position: relative; z-index: 2; align-self: center; width: 100%; padding: 22px; background: transparent; }
 .home-activities > h2 { margin: 0 0 20px; font-family: "Cormorant Garamond", serif; font-size: 34px; line-height: 1; }
 .home-activities .work-photo-placeholder { aspect-ratio: 16 / 9; }
 .work-carousel { min-width: 0; }
