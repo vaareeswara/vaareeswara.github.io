@@ -112,6 +112,13 @@ footer > p { color: #777165; font-family: "Cormorant Garamond", serif; }
 .menu-toggle span { display: block; width: 24px; height: 2px; background: var(--ink); margin: 5px; }
 .coming-soon { min-height: 320px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; background: #ffffff; border-top: 1px solid #eeeeee; }
 .coming-soon h2 { margin-top: 12px; }
+.initiatives-section { background: #fff; border-top: 1px solid #eeeeee; }
+.initiatives-heading { margin-bottom: 32px; }
+.initiatives-heading h2 { margin-top: 14px; }
+.initiative-rail { display: grid; grid-auto-columns: minmax(230px, 260px); grid-auto-flow: column; gap: 16px; overflow-x: auto; margin: 0; padding: 4px 0 18px; list-style: none; scroll-snap-type: x mandatory; }
+.initiative-card { min-height: 210px; display: flex; flex-direction: column; justify-content: space-between; padding: 24px; border: 1px solid #e8e2d3; background: #fff; scroll-snap-align: start; }
+.initiative-number { color: #9d7d37; font-size: 12px; font-weight: 600; }
+.initiative-card h3 { max-width: 220px; margin: 24px 0 0; font-family: "Cormorant Garamond", serif; font-size: 27px; line-height: 1.15; font-weight: 600; }
 .contact-section { min-height: 430px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; border-top: 1px solid #eeeeee; }
 .contact-section .eyebrow { justify-content: center; }
 .contact-section h2 { margin: 18px 0 10px; }
@@ -195,6 +202,9 @@ footer > p { color: #777165; font-family: "Cormorant Garamond", serif; }
   .work-heading > p { margin-top: 20px; }
   .work-grid { grid-template-columns: 1fr; }
   .members-grid { gap: 14px; }
+  .initiative-rail { grid-auto-columns: minmax(220px, 78vw); gap: 12px; }
+  .initiative-card { min-height: 190px; padding: 20px; }
+  .initiative-card h3 { font-size: 24px; }
   .member-profile h3 { font-size: 20px; }
   .work-card.featured { grid-column: auto; }
   .work-card { height: 390px; }
