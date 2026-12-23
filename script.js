@@ -53,10 +53,13 @@ if (workTrack) {
     scrollToWorkSlide(currentWorkSlide() + 1);
   });
 
+  const workVideos = [...workTrack.querySelectorAll('video')];
+  const isVideoPlaying = () => workVideos.some((video) => !video.paused && !video.ended);
+
   const pauseAutoAdvance = () => window.clearInterval(autoAdvanceTimer);
   const startAutoAdvance = () => {
     pauseAutoAdvance();
-    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches && !workCarousel.matches(':hover') && !workCarousel.contains(document.activeElement)) {
+    if (!isVideoPlaying() && !window.matchMedia('(prefers-reduced-motion: reduce)').matches && !workCarousel.matches(':hover') && !workCarousel.contains(document.activeElement)) {
       autoAdvanceTimer = window.setInterval(() => {
         scrollToWorkSlide(currentWorkSlide() + 1);
       }, 3000);
@@ -71,5 +74,21 @@ if (workTrack) {
   });
   workCarousel.addEventListener('pointerdown', pauseAutoAdvance);
   workCarousel.addEventListener('pointerup', startAutoAdvance);
+
+  // Hold the carousel still while a video plays, and stop a video once its slide scrolls away.
+  workVideos.forEach((video) => {
+    video.addEventListener('play', pauseAutoAdvance);
+    video.addEventListener('pause', startAutoAdvance);
+    video.addEventListener('ended', startAutoAdvance);
+  });
+  if ('IntersectionObserver' in window) {
+    const videoVisibility = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting && !entry.target.paused) entry.target.pause();
+      });
+    }, { root: workTrack, threshold: 0.5 });
+    workVideos.forEach((video) => videoVisibility.observe(video));
+  }
+
   startAutoAdvance();
 }
