@@ -14,6 +14,7 @@
       'nav.work': 'మా సేవలు',
       'nav.events': 'కార్యక్రమాలు & దాతృత్వం',
       'nav.contact': 'సంప్రదించండి',
+      'header.blessing': '<span class="blessing-name">శ్రీ శ్రీ రాజయోగి<br>సిద్ధేశ్వర మహారాజ్</span> <span class="blessing-lead">వారి ఆశీస్సులతో</span>',
       'footer.tagline': 'ఆధ్యాత్మికత · సేవ · సమాజం',
 
       // Home: hero and carousel
