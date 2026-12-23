@@ -121,7 +121,14 @@ footer > p { color: #777165; font-family: "Cormorant Garamond", serif; }
 .work-slide { display: flex; flex-direction: column; flex: 0 0 100%; min-width: 0; gap: 14px; scroll-snap-align: start; }
 .work-photo-placeholder { width: 100%; aspect-ratio: 4 / 3; display: grid; place-items: center; background: #f4f3ef; color: #837d70; font-size: 12px; }
 .work-slide-image { display: block; width: 100%; max-width: 100%; min-width: 0; aspect-ratio: 3 / 2; object-fit: contain; background: #f4f3ef; }
-.work-slide-video { display: block; width: 100%; max-width: 100%; min-width: 0; aspect-ratio: 16 / 9; object-fit: contain; background: #1d1b17; }
+.our-work { background: #fff; border-top: 1px solid #eeeeee; }
+.our-work-heading, .our-work-item { max-width: 900px; }
+.our-work-heading { margin-bottom: 36px; }
+.our-work-heading h2 { margin-top: 14px; }
+.our-work-intro { margin: 22px 0 0; color: #5e594e; font-size: 16px; line-height: 1.75; }
+.our-work-video { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: #1d1b17; }
+.our-work-item h3 { margin: 16px 0 0; font-family: "Cormorant Garamond", serif; font-size: 28px; font-weight: 600; }
+.our-work-item p { margin: 8px 0 0; color: #5e594e; font-size: 15px; line-height: 1.7; }
 .work-slide-copy p { margin: 8px 0 0; color: #5e594e; font-size: 13px; line-height: 1.5; }
 .work-slide-copy .work-slide-subtitle { color: #806729; font-family: "Cormorant Garamond", serif; font-size: 19px; }
 .work-slide h3 { min-height: 54px; margin: 0; font-family: "Cormorant Garamond", serif; font-size: 24px; line-height: 1.15; font-weight: 600; }
@@ -144,7 +151,7 @@ footer > p { color: #777165; font-family: "Cormorant Garamond", serif; }
 .member-profile { flex: 0 0 clamp(170px, 16vw, 205px); min-width: 0; scroll-snap-align: start; }
 .member-photo { aspect-ratio: 4 / 5; display: grid; place-items: center; background: #f4f3ef; color: #837d70; font-size: 12px; object-fit: cover; }
 .member-profile h3 { margin: 14px 0 5px; font-family: "Cormorant Garamond", serif; font-size: 24px; font-weight: 600; }
-.member-profile p { margin: 0; color: #777165; font-size: 13px; }
+.member-profile p { margin: 0; color: #806729; font-size: 14px; font-weight: 600; letter-spacing: .02em; }
 .about-page { padding: 154px 8% 100px; background: #fff; }
 .about-content { max-width: 900px; margin: 0 auto; text-align: center; }
 .about-heading .eyebrow { justify-content: center; }

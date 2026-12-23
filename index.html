@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=temple-video">
+  <link rel="stylesheet" href="styles.css?v=member-roles">
 </head>
 <body>
   <header class="site-header" id="top">
@@ -54,10 +54,7 @@
         <div class="work-carousel" aria-roledescription="carousel">
           <div class="work-track" id="work-track" tabindex="0" aria-label="Home initiatives">
             <article class="work-slide" aria-roledescription="slide">
-              <video class="work-slide-video" controls playsinline preload="metadata" aria-label="Video: Renovation of Temples">
-                <source src="Videos/Renovation%20of%20Temples.mp4#t=0.1" type="video/mp4">
-                Your browser does not support video playback.
-              </video>
+              <div class="work-photo-placeholder" role="img" aria-label="Photo">Photo</div>
               <h3>Renovation of Temples</h3>
             </article>
             <article class="work-slide" aria-roledescription="slide">
@@ -92,6 +89,22 @@
       <a class="text-arrow" href="about.html">Read our full story <span>→</span></a>
     </section>
 
+    <section class="our-work section" id="work">
+      <div class="our-work-heading">
+        <p class="eyebrow dark"><span></span> Our Work</p>
+        <h2>Seva in action.</h2>
+        <p class="our-work-intro">From restoring sacred spaces to teaching daily rituals and yoga, our work keeps tradition alive in the places where communities gather. Every effort is made possible by people who give their time, their skills and their support.</p>
+      </div>
+      <article class="our-work-item">
+        <video class="our-work-video" controls playsinline preload="metadata" aria-label="Video: Renovation of Temples">
+          <source src="Videos/Renovation%20of%20Temples.mp4#t=0.1" type="video/mp4">
+          Your browser does not support video playback.
+        </video>
+        <h3>Renovation of Temples</h3>
+        <p>A temple is where a community prays, gathers and grows together. We restore temples so they can serve devotees for generations to come.</p>
+      </article>
+    </section>
+
     <section class="members-section section" id="trust-members">
       <div class="members-heading">
         <p class="eyebrow dark"><span></span> Trust Members</p>
@@ -104,7 +117,7 @@
           <p>Managing Trustee</p>
         </article>
         <article class="member-profile">
-          <div class="member-photo" role="img" aria-label="Photo">Photo</div>
+          <img class="member-photo" src="Photos/Maram%20JayaRami%20Reddy.png" alt="Portrait of Maram JayaRami Reddy" loading="lazy">
           <h3>Maram JayaRami Reddy</h3>
           <p>Treasurer</p>
         </article>
@@ -133,7 +146,7 @@
       </div>
       <div class="members-grid">
         <article class="member-profile">
-          <img class="member-photo" src="Photos/Maram%20Rajasekhar%20Reddy.jpeg" alt="Portrait of Maram Rajasekhara Reddy" loading="lazy">
+          <img class="member-photo" src="Photos/Maram%20Rajasekar%20Reddy.jpeg" alt="Portrait of Maram Rajasekhara Reddy" loading="lazy">
           <h3>Maram Rajasekhara Reddy</h3>
           <p>Construction</p>
         </article>
@@ -148,12 +161,12 @@
           <p>Design and Decoration</p>
         </article>
         <article class="member-profile">
-          <div class="member-photo" role="img" aria-label="Photo">Photo</div>
+          <img class="member-photo" src="Photos/Maram%20Anuradha.png" alt="Portrait of Maram Anuradha" loading="lazy">
           <h3>Maram Anuradha</h3>
           <p>Interior</p>
         </article>
         <article class="member-profile">
-          <img class="member-photo" src="Photos/Maram%20Rajani.jpeg" alt="Portrait of Maram Rajani" loading="lazy">
+          <img class="member-photo" src="Photos/Maram%20Rajani.png" alt="Portrait of Maram Rajani" loading="lazy">
           <h3>Maram Rajani</h3>
           <p>Accounts</p>
         </article>
@@ -163,16 +176,11 @@
           <p>Design and Decoration</p>
         </article>
         <article class="member-profile">
-          <div class="member-photo" role="img" aria-label="Photo">Photo</div>
+          <img class="member-photo" src="Photos/Kypu%20Venkateswara%20Reddy.png" alt="Portrait of Kypu Venkateswara Reddy" loading="lazy">
           <h3>Kypu Venkateswara Reddy</h3>
           <p>Civil Engineer</p>
         </article>
       </div>
-    </section>
-
-    <section class="coming-soon section" id="work">
-      <p class="eyebrow dark"><span></span> Our Work</p>
-      <h2>Coming Soon</h2>
     </section>
 
     <section class="coming-soon section" id="events">
@@ -198,6 +206,6 @@
     <p>Spirituality · Seva · Community</p>
     <div class="footer-links"><a href="about.html">About</a><a href="index.html#work">Our Work</a><a href="index.html#contact">Be in Touch</a></div>
   </footer>
-  <script src="script.js?v=temple-video"></script>
+  <script src="script.js?v=member-roles"></script>
 </body>
 </html>
