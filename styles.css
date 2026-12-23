@@ -116,11 +116,11 @@ footer > p { color: #777165; font-family: "Cormorant Garamond", serif; }
 .home-activities > h2 { margin: 0 0 20px; font-family: "Cormorant Garamond", serif; font-size: 34px; line-height: 1; }
 .home-activities .work-photo-placeholder { aspect-ratio: 16 / 9; }
 .work-carousel { min-width: 0; }
-.work-track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.work-track { display: flex; min-width: 0; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
 .work-track::-webkit-scrollbar { display: none; }
-.work-slide { display: flex; flex-direction: column; flex: 0 0 100%; gap: 14px; scroll-snap-align: start; }
+.work-slide { display: flex; flex-direction: column; flex: 0 0 100%; min-width: 0; gap: 14px; scroll-snap-align: start; }
 .work-photo-placeholder { width: 100%; aspect-ratio: 4 / 3; display: grid; place-items: center; background: #f4f3ef; color: #837d70; font-size: 12px; }
-.work-slide-image { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: #f4f3ef; }
+.work-slide-image { display: block; width: 100%; max-width: 100%; min-width: 0; aspect-ratio: 3 / 2; object-fit: contain; background: #f4f3ef; }
 .work-slide-copy p { margin: 8px 0 0; color: #5e594e; font-size: 13px; line-height: 1.5; }
 .work-slide-copy .work-slide-subtitle { color: #806729; font-family: "Cormorant Garamond", serif; font-size: 19px; }
 .work-slide h3 { min-height: 54px; margin: 0; font-family: "Cormorant Garamond", serif; font-size: 24px; line-height: 1.15; font-weight: 600; }
