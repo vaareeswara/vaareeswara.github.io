@@ -8,20 +8,21 @@
   --muted: #777165;
 }
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; scroll-padding-top: 124px; }
 body { margin: 0; font-family: "DM Sans", "Noto Sans Telugu", sans-serif; color: var(--ink); background: var(--paper); }
 body.menu-open { overflow: hidden; }
 a { color: inherit; text-decoration: none; }
 img { display: block; width: 100%; }
-.site-header { height: 92px; padding: 0 5.5%; display: flex; align-items: center; position: absolute; z-index: 20; width: 100%; color: var(--ink); background: rgba(255,255,255,.96); border-bottom: 1px solid #eeeeee; }
-.brand { display: flex; align-items: center; gap: 11px; }
-.brand-mark { width: 48px; height: 48px; border: 1px solid currentColor; border-radius: 50%; display: grid; place-items: center; }
-.brand-mark img { width: 38px; height: 38px; object-fit: contain; border-radius: 50%; }
+.site-header { height: 112px; padding: 0 5.5%; display: flex; align-items: center; position: fixed; top: 0; left: 0; z-index: 50; width: 100%; transition: box-shadow .2s ease; color: var(--ink); background: #fff; border-bottom: 1px solid #eeeeee; }
+.site-header.scrolled { box-shadow: 0 4px 18px rgba(29,27,23,.08); }
+.brand { display: flex; align-items: center; gap: 14px; flex-shrink: 0; }
+.brand-mark { width: 84px; height: 84px; flex-shrink: 0; border: 1px solid currentColor; border-radius: 50%; display: grid; place-items: center; }
+.brand-mark img { width: 74px; height: 74px; object-fit: contain; border-radius: 50%; }
 .brand-mark span { font-family: serif; font-size: 26px; color: #9d7d37; }
-.brand-name { font-family: "Cormorant Garamond", "Noto Serif Telugu", serif; font-size: 24px; line-height: .82; font-weight: 700; letter-spacing: .02em; }
-.brand-name span { display: block; margin-top: 8px; font-family: "DM Sans", "Noto Sans Telugu", sans-serif; font-size: 8px; letter-spacing: .45em; }
+.brand-name { font-family: "Cormorant Garamond", "Noto Serif Telugu", serif; font-size: 30px; line-height: 1; font-weight: 700; letter-spacing: .02em; }
+.brand-name span { display: block; margin-top: 5px; color: #806729; font-family: "DM Sans", "Noto Sans Telugu", sans-serif; font-size: 12px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; }
 .main-nav { display: flex; gap: 34px; margin: auto; font-size: 14px; }
-.main-nav a { opacity: .72; position: relative; }
+.main-nav a { opacity: .72; position: relative; white-space: nowrap; }
 .main-nav a:hover, .main-nav a.active { opacity: 1; }
 .main-nav a.active::after { content: ""; position: absolute; left: 0; right: 0; bottom: -13px; height: 2px; background: var(--gold-light); }
 .nav-dropdown { position: relative; }
@@ -33,10 +34,16 @@ img { display: block; width: 100%; }
 .nav-dropdown-menu a { display: block; padding: 11px 18px; }
 .nav-dropdown-menu a:hover { background: #f7f5ef; }
 .menu-toggle { display: none; border: 0; background: none; }
-.hero { min-height: 760px; height: 92vh; max-height: 920px; position: relative; color: var(--ink); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 4%; align-items: center; padding: 105px 6% 45px; }
+.hero { min-height: 780px; height: 92vh; max-height: 940px; position: relative; color: var(--ink); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 4%; align-items: center; padding: 125px 6% 45px; }
 .hero-image { position: absolute; inset: 0; background: url("https://images.unsplash.com/photo-1606293926249-edc3d82b0d4e?auto=format&fit=crop&w=2000&q=88") center 58%/cover no-repeat; }
 .hero-shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(255,255,255,.96) 0%, rgba(255,255,255,.82) 48%, rgba(255,255,255,.25) 100%), linear-gradient(0deg, rgba(255,255,255,.68), transparent 35%); }
-.hero-copy { position: relative; z-index: 2; width: auto; margin: 0; padding-top: 0; }
+.hero-copy { position: relative; z-index: 2; width: auto; margin: 0; padding-top: 0; text-align: center; }
+.hero-copy .eyebrow { justify-content: center; gap: 16px; font-size: 16px; font-weight: 600; letter-spacing: .2em; color: #5e4c1f; }
+.hero-copy .eyebrow span, .hero-copy .eyebrow::after { width: 54px; background: var(--gold); }
+.hero-copy .eyebrow::after { content: ""; height: 1px; }
+html[lang="te"] .hero-copy .eyebrow { font-size: 18px; letter-spacing: .02em; }
+.hero-copy .hero-lead { margin-left: auto; margin-right: auto; }
+.hero-logo { width: 230px; height: 230px; padding: 16px; background: #fff9f2; object-fit: contain; margin: 0 auto 30px; border-radius: 50%; border: 1px solid #d2c7ac; box-shadow: 0 10px 30px rgba(128,103,41,.16); }
 .eyebrow { text-transform: uppercase; letter-spacing: .25em; font-size: 10px; font-weight: 600; display: flex; align-items: center; gap: 12px; }
 .eyebrow span { width: 38px; height: 1px; background: var(--gold-light); }
 .eyebrow.dark { color: #5e4c1f; font-size: 15px; font-weight: 700; letter-spacing: .18em; }
@@ -102,8 +109,8 @@ img { display: block; width: 100%; }
 .contact-form input:focus, .contact-form textarea:focus { border-color: #806729; }
 .contact-form .button { width: 180px; }
 footer { height: 130px; background: var(--paper); color: var(--ink); border-top: 1px solid #e8e2d3; display: flex; align-items: center; justify-content: space-between; padding: 0 5.5%; }
-.footer-brand .brand-mark { width: 44px; height: 44px; }
-.footer-brand .brand-mark img { width: 36px; height: 36px; }
+.footer-brand .brand-mark { width: 64px; height: 64px; }
+.footer-brand .brand-mark img { width: 56px; height: 56px; }
 footer > p { color: #777165; font-family: "Cormorant Garamond", "Noto Serif Telugu", serif; }
 .footer-links { display: flex; gap: 24px; font-size: 12px; }
 .menu-toggle span { display: block; width: 24px; height: 2px; background: var(--ink); margin: 5px; }
@@ -126,11 +133,16 @@ footer > p { color: #777165; font-family: "Cormorant Garamond", "Noto Serif Telu
 .our-work-item h3 { margin: 16px 0 0; font-family: "Cormorant Garamond", "Noto Serif Telugu", serif; font-size: 28px; font-weight: 600; }
 .our-work-item p { margin: 8px 0 0; color: #5e594e; font-size: 15px; line-height: 1.7; }
 .work-slide-banner { aspect-ratio: 16 / 9; height: auto; object-fit: cover; }
+.work-slide-fit { object-fit: contain; background: #eef0ea; }
 .work-slide-copy p { margin: 8px 0 0; color: #5e594e; font-size: 13px; line-height: 1.5; }
 .work-slide-copy .work-slide-subtitle { color: #806729; font-family: "Cormorant Garamond", "Noto Serif Telugu", serif; font-size: 19px; }
 .work-slide h3 { min-height: 54px; margin: 0; font-family: "Cormorant Garamond", "Noto Serif Telugu", serif; font-size: 24px; line-height: 1.15; font-weight: 600; }
-.work-controls { display: flex; justify-content: flex-end; gap: 10px; padding-top: 16px; }
-.work-control { width: 40px; height: 40px; display: grid; place-items: center; border: 1px solid #d2c7ac; background: #fff; color: var(--ink); font-size: 19px; cursor: pointer; }
+.work-dots { display: flex; justify-content: center; gap: 4px; padding-top: 18px; }
+.work-dot { width: 26px; height: 26px; padding: 0; border: 0; background: none; display: grid; place-items: center; cursor: pointer; }
+.work-dot::before { content: ""; width: 10px; height: 10px; border-radius: 5px; background: #d2c7ac; transition: width .25s ease, background .25s ease; }
+.work-dot:hover::before { background: #b9ae92; }
+.work-dot[aria-current="true"]::before { width: 26px; background: #806729; }
+.work-dot:focus-visible { outline: 2px solid #806729; outline-offset: 2px; border-radius: 6px; }
 .contact-section { min-height: 300px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; border-top: 1px solid #eeeeee; }
 .contact-section .eyebrow { justify-content: center; }
 .contact-section > p:not(.eyebrow) { max-width: 600px; margin: 8px auto; color: #5e594e; line-height: 1.7; }
@@ -148,7 +160,7 @@ footer > p { color: #777165; font-family: "Cormorant Garamond", "Noto Serif Telu
 .member-photo { aspect-ratio: 4 / 5; display: grid; place-items: center; background: #f4f3ef; color: #837d70; font-size: 12px; object-fit: cover; object-position: center top; }
 .member-profile h3 { margin: 14px 0 5px; font-family: "Cormorant Garamond", "Noto Serif Telugu", serif; font-size: 24px; font-weight: 600; }
 .member-profile p { margin: 0; color: #806729; font-size: 14px; font-weight: 600; letter-spacing: .02em; }
-.about-page { padding: 154px 8% 100px; background: #fff; }
+.about-page { padding: 174px 8% 100px; background: #fff; }
 .about-content { max-width: 900px; margin: 0 auto; text-align: center; }
 .about-heading .eyebrow { justify-content: center; }
 .about-heading h1 { margin: 24px 0 28px; font-family: "Cormorant Garamond", "Noto Serif Telugu", serif; font-size: 72px; line-height: .96; font-weight: 600; }
@@ -183,19 +195,35 @@ html[lang="te"] .about-content .about-transliteration { display: none; }
 html[lang="te"] .about-content .about-verse { font-size: 23px; line-height: 1.7; }
 html[lang="te"] .about-content p, html[lang="te"] .our-work-item p { font-size: 16px; line-height: 1.85; }
 html[lang="te"] .about-content .about-closing { font-size: 21px; line-height: 1.7; }
-@media (max-width: 900px) {
+@media (max-width: 1240px) {
+  .main-nav { gap: 20px; font-size: 13px; }
+  html[lang="te"] .main-nav { gap: 16px; }
+  .brand-mark { width: 72px; height: 72px; }
+  .brand-mark img { width: 63px; height: 63px; }
+  .brand-name { font-size: 26px; }
+  .brand-name span { font-size: 11px; letter-spacing: .16em; }
+}
+@media (max-width: 1100px) {
   .lang-switch { order: 0; margin-left: auto; }
   .lang-switch button { min-height: 32px; padding: 0 10px; font-size: 12px; }
-  .site-header { height: 78px; }
-  .brand-mark { width: 42px; height: 42px; }
-  .brand-name { font-size: 20px; }
   .menu-toggle { display: block; order: 2; margin-left: 12px; z-index: 30; }
-  .main-nav { display: none; position: fixed; inset: 0; background: #17372f; flex-direction: column; justify-content: center; align-items: center; font-size: 24px; }
+  .main-nav { display: none; position: fixed; inset: 0; background: var(--paper); color: var(--ink); flex-direction: column; justify-content: center; align-items: center; font-size: 24px; }
   .main-nav.open { display: flex; }
   .nav-dropdown { text-align: center; }
   .nav-dropdown-menu { position: static; min-width: 0; padding: 4px 0 0; background: transparent; border: 0; box-shadow: none; }
   .nav-dropdown-menu a { padding: 8px 14px; font-size: 18px; }
-  .hero { height: auto; min-height: 0; max-height: none; display: flex; flex-direction: column; align-items: stretch; padding: 112px 0 48px; }
+  html[lang="te"] .main-nav { gap: 26px; }
+}
+@media (max-width: 900px) {
+  .hero-logo { width: 170px; height: 170px; padding: 12px; margin: 0 auto 22px; }
+  html { scroll-padding-top: 98px; }
+  .site-header { height: 88px; }
+  .brand { gap: 10px; }
+  .brand-mark { width: 62px; height: 62px; }
+  .brand-mark img { width: 54px; height: 54px; }
+  .brand-name { font-size: 22px; }
+  .brand-name span { font-size: 10px; letter-spacing: .14em; }
+  .hero { height: auto; min-height: 0; max-height: none; display: flex; flex-direction: column; align-items: stretch; padding: 122px 0 48px; }
   .hero-copy { width: 86%; margin: 0 auto; padding-top: 16px; }
   .home-activities { width: 86%; margin: 34px auto 0; }
   .hero h1 { font-size: 64px; }
@@ -206,15 +234,27 @@ html[lang="te"] .about-content .about-closing { font-size: 21px; line-height: 1.
   .work-grid { grid-template-columns: 1fr 1fr; }
   .work-card.featured { grid-column: 1/-1; }
   .events { grid-template-columns: 38% 62%; }
-  .main-nav { background: var(--paper); color: var(--ink); }
 }
 @media (max-width: 620px) {
+  .hero-copy .eyebrow { gap: 10px; font-size: 12.5px; letter-spacing: .14em; }
+  .hero-copy .eyebrow span, .hero-copy .eyebrow::after { width: 28px; }
+  html[lang="te"] .hero-copy .eyebrow { font-size: 15px; }
+  .hero-logo { width: 140px; height: 140px; padding: 10px; margin: 0 auto 20px; }
+  html { scroll-padding-top: 90px; }
+  .site-header { height: 80px; padding: 0 4%; }
+  .brand { gap: 8px; }
+  .brand-mark { width: 52px; height: 52px; }
+  .brand-mark img { width: 45px; height: 45px; }
+  .brand-name { font-size: 18px; }
+  .brand-name span { font-size: 8.5px; letter-spacing: .1em; }
+  .lang-switch button { padding: 0 8px; }
+  .menu-toggle { margin-left: 6px; padding: 0; }
   html[lang="te"] .hero h1 { font-size: 38px; }
   html[lang="te"] .section h2 { font-size: 34px; }
   html[lang="te"] .about-heading h1 { font-size: 36px; }
   html[lang="te"] .about-content h2 { font-size: 29px; }
   html[lang="te"] .home-about > p:not(.eyebrow), html[lang="te"] .about-purpose { font-size: 18px; }
-  .about-page { padding: 122px 6% 72px; }
+  .about-page { padding: 132px 6% 72px; }
   .about-heading h1 { font-size: 48px; }
   .about-purpose { font-size: 21px; }
   .about-content section { margin-top: 40px; padding-top: 26px; }

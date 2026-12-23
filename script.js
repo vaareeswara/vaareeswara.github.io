@@ -1,3 +1,21 @@
+const siteHeader = document.querySelector('.site-header');
+if (siteHeader) {
+  const markScrolled = () => siteHeader.classList.toggle('scrolled', window.scrollY > 8);
+  window.addEventListener('scroll', markScrolled, { passive: true });
+  markScrolled();
+}
+
+// Logo and Home links go to the home page; when already there, glide back to the top instead of reloading.
+const onHomePage = /(^|\/)(index\.html)?$/.test(window.location.pathname);
+document.querySelectorAll('a[href="index.html"]').forEach((link) => {
+  link.addEventListener('click', (event) => {
+    if (!onHomePage) return;
+    event.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    if (window.location.hash) history.replaceState(null, '', window.location.pathname + window.location.search);
+  });
+});
+
 const menuToggle = document.querySelector('.menu-toggle');
 const nav = document.querySelector('.main-nav');
 
@@ -31,8 +49,7 @@ if (form) {
 const workTrack = document.querySelector('.work-track');
 if (workTrack) {
   const workSlides = [...workTrack.querySelectorAll('.work-slide')];
-  const previousWorkButton = document.querySelector('[data-work-prev]');
-  const nextWorkButton = document.querySelector('[data-work-next]');
+  const workDots = document.querySelector('.work-dots');
   const workCarousel = document.querySelector('.work-carousel');
   let autoAdvanceTimer;
 
@@ -46,12 +63,24 @@ if (workTrack) {
     workTrack.scrollTo({ left: wrappedIndex * workTrack.clientWidth, behavior: 'smooth' });
   };
 
-  previousWorkButton.addEventListener('click', () => {
-    scrollToWorkSlide(currentWorkSlide() - 1);
+  // One dot per slide; the current slide's dot is marked and stays in step with swipes and auto-advance.
+  const dotButtons = workSlides.map((slide, index) => {
+    const dot = document.createElement('button');
+    dot.type = 'button';
+    dot.className = 'work-dot';
+    const slideTitle = slide.querySelector('h3')?.textContent.trim();
+    dot.setAttribute('aria-label', `Slide ${index + 1} of ${workSlides.length}${slideTitle ? `: ${slideTitle}` : ''}`);
+    dot.addEventListener('click', () => scrollToWorkSlide(index));
+    workDots?.append(dot);
+    return dot;
   });
-  nextWorkButton.addEventListener('click', () => {
-    scrollToWorkSlide(currentWorkSlide() + 1);
-  });
+
+  const markCurrentDot = () => {
+    const current = currentWorkSlide();
+    dotButtons.forEach((dot, index) => dot.setAttribute('aria-current', String(index === current)));
+  };
+  workTrack.addEventListener('scroll', markCurrentDot, { passive: true });
+  markCurrentDot();
 
   const workVideos = [...workTrack.querySelectorAll('video')];
   const isVideoPlaying = () => workVideos.some((video) => !video.paused && !video.ended);

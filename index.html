@@ -9,19 +9,19 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600&family=Noto+Sans+Telugu:wght@400;500;600&family=Noto+Serif+Telugu:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=verses">
+  <link rel="stylesheet" href="styles.css?v=it-promotions">
 </head>
 <body>
-  <header class="site-header" id="top">
-    <a class="brand" href="#top" aria-label="Vaareeswara home">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Vaareeswara Aadhyatmika Trust home">
       <span class="brand-mark" aria-hidden="true"><img src="logos/vaareeswara-logo-telugu-gold.png" alt=""></span>
-      <span class="brand-name">Vaareeswara</span>
+      <span class="brand-name">Vaareeswara <span>Aadhyatmika Trust</span></span>
     </a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">
       <span></span><span></span><span></span>
     </button>
     <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
-      <a class="active" href="#top" data-i18n="nav.home">Home</a>
+      <a class="active" href="index.html" data-i18n="nav.home">Home</a>
       <a href="#about" data-i18n="nav.about">About</a>
       <details class="nav-dropdown">
         <summary data-i18n="nav.members">Trust Members</summary>
@@ -31,7 +31,7 @@
         </div>
       </details>
       <a href="index.html#work" data-i18n="nav.work">Our Work</a>
-      <a href="index.html#events" data-i18n="nav.events">Events</a>
+      <a href="index.html#events" data-i18n="nav.events">Events &amp; Charities</a>
       <a href="index.html#contact" data-i18n="nav.contact">Be in Touch</a>
     </nav>
     <div class="lang-switch" role="group" aria-label="Language / భాష">
@@ -45,6 +45,7 @@
       <div class="hero-image" role="img" aria-label="Devotional lamp glowing at a temple"></div>
       <div class="hero-shade"></div>
       <div class="hero-copy">
+        <img class="hero-logo" src="logos/vaareeswara-logo-telugu-gold.png" alt="Vaareeswara Aadhyatmika Trust logo" width="230" height="230">
         <p class="eyebrow" data-i18n="hero.eyebrow"><span></span> Serving with faith & purpose</p>
         <h1 id="hero-title" data-i18n="hero.title">A sacred path to<br><em>serve humanity.</em></h1>
         <p class="hero-lead" data-i18n="hero.lead">Rooted in timeless values, we create pathways for spiritual growth, compassionate service, and lasting community wellbeing.</p>
@@ -66,7 +67,7 @@
               <h3 data-i18n="work.pooja">Conducting Free Sessions on “Daily Pooja Processes”</h3>
             </article>
             <article class="work-slide" aria-roledescription="slide">
-              <img class="work-slide-image" src="Photos/Yoga%20Wellness_%20Sunrise%20to%20Serenity.png" alt="Yoga wellness guide featuring poses, breathing exercises, meditation and a daily yoga routine" loading="lazy">
+              <img class="work-slide-image work-slide-banner work-slide-fit" src="Photos/yoga-wellness.jpg" alt="Yoga wellness guide featuring poses, breathing exercises, meditation and a daily yoga routine" width="1280" height="853" loading="lazy">
               <h3 data-i18n="work.yoga">Free Yoga Sessions</h3>
             </article>
             <article class="work-slide" aria-roledescription="slide">
@@ -74,10 +75,7 @@
               <h3 data-i18n="work.education">Helping Hands for Free Education</h3>
             </article>
           </div>
-          <div class="work-controls" aria-label="Carousel controls">
-            <button class="work-control" type="button" data-work-prev aria-label="Previous initiative" title="Previous initiative">←</button>
-            <button class="work-control" type="button" data-work-next aria-label="Next initiative" title="Next initiative">→</button>
-          </div>
+          <div class="work-dots" role="group" aria-label="Choose an initiative"></div>
         </div>
       </aside>
     </section>
@@ -150,7 +148,7 @@
           <p data-i18n="role.construction">Construction</p>
         </article>
         <article class="member-profile">
-          <img class="member-photo" src="Photos/Medagam%20Chandrasekara%20Reddy.jpeg" alt="Portrait of Medagam Chandrasekhara Reddy" loading="lazy">
+          <img class="member-photo" src="Photos/Medagam%20Chandrasekhara%20Reddy.png" alt="Portrait of Medagam Chandrasekhara Reddy" loading="lazy">
           <h3>Medagam Chandrasekhara Reddy</h3>
           <p data-i18n="role.revenue">Revenue</p>
         </article>
@@ -167,7 +165,7 @@
         <article class="member-profile">
           <img class="member-photo" src="Photos/Maram%20Rajani.png?v=2" alt="Portrait of Maram Rajani" loading="lazy">
           <h3>Maram Rajani</h3>
-          <p data-i18n="role.accounts">Accounts</p>
+          <p data-i18n="role.coTreasurer">Co-Treasurer</p>
         </article>
         <article class="member-profile">
           <img class="member-photo" src="Photos/Maram%20Jyothi.jpeg" alt="Portrait of Maram Jyothi" loading="lazy">
@@ -182,12 +180,13 @@
         <article class="member-profile">
           <img class="member-photo" src="Photos/Idamakanti%20Gurava%20Reddy.jpg" alt="Portrait of Idamakanti Gurava Reddy" loading="lazy">
           <h3>Idamakanti Gurava Reddy</h3>
+          <p data-i18n="role.itPromotions">IT &amp; Promotions</p>
         </article>
       </div>
     </section>
 
     <section class="coming-soon section" id="events">
-      <p class="eyebrow dark" data-i18n="events.eyebrow"><span></span> Events</p>
+      <p class="eyebrow dark" data-i18n="events.eyebrow"><span></span> Events &amp; Charities</p>
       <h2 data-i18n="events.soon">Coming Soon</h2>
     </section>
 
@@ -201,14 +200,14 @@
   </main>
 
   <footer>
-    <a class="brand footer-brand" href="index.html#top">
+    <a class="brand footer-brand" href="index.html">
       <span class="brand-mark" aria-hidden="true"><img src="logos/vaareeswara-logo-telugu-gold.png" alt=""></span>
-      <span class="brand-name">Vaareeswara</span>
+      <span class="brand-name">Vaareeswara <span>Aadhyatmika Trust</span></span>
     </a>
     <p data-i18n="footer.tagline">Spirituality · Seva · Community</p>
     <div class="footer-links"><a href="about.html" data-i18n="nav.about">About</a><a href="index.html#work" data-i18n="nav.work">Our Work</a><a href="index.html#contact" data-i18n="nav.contact">Be in Touch</a></div>
   </footer>
-  <script src="i18n.js?v=verses"></script>
-  <script src="script.js?v=verses"></script>
+  <script src="i18n.js?v=it-promotions"></script>
+  <script src="script.js?v=it-promotions"></script>
 </body>
 </html>
