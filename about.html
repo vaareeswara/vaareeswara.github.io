@@ -4,12 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Learn about Vaareeswara Aadhyatmika Trust, its roots, purpose, and work to protect and pass on culture and rituals.">
-  <title>About Us | Vaareeswara</title>
+  <title data-i18n="about.pageTitle">About Us | Vaareeswara</title>
   <link rel="icon" type="image/png" href="logos/vaareeswara-logo-telugu-gold.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600&family=Noto+Sans+Telugu:wght@400;500;600&family=Noto+Serif+Telugu:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=verses">
 </head>
 <body>
   <header class="site-header" id="top">
@@ -21,65 +21,69 @@
       <span></span><span></span><span></span>
     </button>
     <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
-      <a href="index.html#top">Home</a>
-      <a class="active" href="about.html">About</a>
+      <a href="index.html#top" data-i18n="nav.home">Home</a>
+      <a class="active" href="about.html" data-i18n="nav.about">About</a>
       <details class="nav-dropdown">
-        <summary>Trust Members</summary>
+        <summary data-i18n="nav.members">Trust Members</summary>
         <div class="nav-dropdown-menu">
-          <a href="index.html#trust-members">Trust Members</a>
-          <a href="index.html#supporting-team">Supporting Team</a>
+          <a href="index.html#trust-members" data-i18n="nav.members">Trust Members</a>
+          <a href="index.html#supporting-team" data-i18n="nav.team">Supporting Team</a>
         </div>
       </details>
-      <a href="index.html#work">Our Work</a>
-      <a href="index.html#events">Events</a>
-      <a href="index.html#contact">Be in Touch</a>
+      <a href="index.html#work" data-i18n="nav.work">Our Work</a>
+      <a href="index.html#events" data-i18n="nav.events">Events</a>
+      <a href="index.html#contact" data-i18n="nav.contact">Be in Touch</a>
     </nav>
+    <div class="lang-switch" role="group" aria-label="Language / భాష">
+      <button type="button" data-lang="en" lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="te" lang="te" aria-pressed="false">తెలుగు</button>
+    </div>
   </header>
 
   <main class="about-page" id="about">
     <article class="about-content">
       <header class="about-heading">
-        <p class="eyebrow dark"><span></span> About Us</p>
-        <h1>Our roots. Our strength.<br>Our duty.</h1>
-        <p class="about-purpose">Vaareeswara Aadhyatmika Trust exists for one purpose: <strong>to protect our culture and rituals, and to pass them on, alive and meaningful, to the generations that follow.</strong></p>
+        <p class="eyebrow dark" data-i18n="about.eyebrow"><span></span> About Us</p>
+        <h1 data-i18n="about.title">Our roots. Our strength.<br>Our duty.</h1>
+        <p class="about-purpose" data-i18n="about.purpose">Vaareeswara Aadhyatmika Trust exists for one purpose: <strong>to protect our culture and rituals, and to pass them on, alive and meaningful, to the generations that follow.</strong></p>
       </header>
 
       <section aria-labelledby="why-we-protect">
-        <h2 id="why-we-protect">Why we protect</h2>
-        <p>Our ancestors left us more than monuments and memories. They left us a way to live.</p>
-        <p>In a lamp lit at dawn, they gave us peace. In yoga and disciplined living, they gave us health. In our stories, festivals and prayers, they gave us inspiration for every season of life.</p>
-        <p>A tradition is not lost in a day. It fades when one generation forgets to teach the next. We choose to remember, to practise and to teach.</p>
+        <h2 id="why-we-protect" data-i18n="about.why">Why we protect</h2>
+        <p data-i18n="about.why1">Our ancestors left us more than monuments and memories. They left us a way to live.</p>
+        <p data-i18n="about.why2">In a lamp lit at dawn, they gave us peace. In yoga and disciplined living, they gave us health. In our stories, festivals and prayers, they gave us inspiration for every season of life.</p>
+        <p data-i18n="about.why3">A tradition is not lost in a day. It fades when one generation forgets to teach the next. We choose to remember, to practise and to teach.</p>
       </section>
 
       <section aria-labelledby="what-we-do">
-        <h2 id="what-we-do">What we do</h2>
+        <h2 id="what-we-do" data-i18n="about.what">What we do</h2>
 
         <div class="about-practice">
-          <h3>We build temples.</h3>
-          <p>A temple is where a community prays, gathers and grows together. We work to construct sacred spaces that will serve generations to come.</p>
+          <h3 data-i18n="about.temples">We build temples.</h3>
+          <p data-i18n="about.templesText">A temple is where a community prays, gathers and grows together. We work to construct sacred spaces that will serve generations to come.</p>
         </div>
 
         <div class="about-practice">
-          <h3>We bring culture to the people.</h3>
-          <p class="about-verse" lang="sa">मातृदेवो भव। पितृदेवो भव। आचार्यदेवो भव। अतिथिदेवो भव॥</p>
+          <h3 data-i18n="about.culture">We bring culture to the people.</h3>
+          <p class="about-verse" lang="sa" data-i18n="about.verse1" data-i18n-lang="sa-Telu">मातृदेवो भव। पितृदेवो भव। आचार्यदेवो भव। अतिथिदेवो भव॥</p>
           <p class="about-transliteration" lang="sa-Latn">Mātṛdevo bhava, Pitṛdevo bhava, Āchāryadevo bhava, Atithidevo bhava</p>
-          <p class="about-translation">Honour your mother, father, teacher and guest as divine.</p>
-          <p>Through seva and spiritual discourses, we carry our values into everyday life and awaken the courage to face its challenges.</p>
+          <p class="about-translation" data-i18n="about.verse1Meaning">Honour your mother, father, teacher and guest as divine.</p>
+          <p data-i18n="about.cultureText">Through seva and spiritual discourses, we carry our values into everyday life and awaken the courage to face its challenges.</p>
         </div>
 
         <div class="about-practice">
-          <h3>We strengthen body and mind.</h3>
-          <p class="about-verse" lang="sa">अहिंसा परमो धर्मः। धर्महिंसा तथैव च॥</p>
+          <h3 data-i18n="about.body">We strengthen body and mind.</h3>
+          <p class="about-verse" lang="sa" data-i18n="about.verse2" data-i18n-lang="sa-Telu">अहिंसा परमो धर्मः। धर्महिंसा तथैव च॥</p>
           <p class="about-transliteration" lang="sa-Latn">Ahiṁsā paramo dharmaḥ, dharma-hiṁsā tathaiva ca</p>
-          <p class="about-translation">Non-violence is the highest dharma; so too is force in defence of dharma.</p>
-          <p>Our yoga sessions build health and inner calm. Our self-defence training builds confidence, discipline and a fighting spirit rooted in dharma.</p>
+          <p class="about-translation" data-i18n="about.verse2Meaning">Non-violence is the highest dharma; so too is force in defence of dharma.</p>
+          <p data-i18n="about.bodyText">Our yoga sessions build health and inner calm. Our self-defence training builds confidence, discipline and a fighting spirit rooted in dharma.</p>
         </div>
       </section>
 
       <section class="about-walk" aria-labelledby="walk-with-us">
-        <h2 id="walk-with-us">Walk with us</h2>
-        <p>Offer your time, your skills or your support. Whoever you are, you have a place here.</p>
-        <p class="about-closing"><strong>What our ancestors protected for us, let us protect for our children.</strong></p>
+        <h2 id="walk-with-us" data-i18n="about.walk">Walk with us</h2>
+        <p data-i18n="about.walkText">Offer your time, your skills or your support. Whoever you are, you have a place here.</p>
+        <p class="about-closing" data-i18n="about.closing"><strong>What our ancestors protected for us, let us protect for our children.</strong></p>
       </section>
     </article>
   </main>
@@ -89,9 +93,10 @@
       <span class="brand-mark" aria-hidden="true"><img src="logos/vaareeswara-logo-telugu-gold.png" alt=""></span>
       <span class="brand-name">Vaareeswara</span>
     </a>
-    <p>Spirituality · Seva · Community</p>
-    <div class="footer-links"><a href="about.html">About</a><a href="index.html#work">Our Work</a><a href="index.html#contact">Be in Touch</a></div>
+    <p data-i18n="footer.tagline">Spirituality · Seva · Community</p>
+    <div class="footer-links"><a href="about.html" data-i18n="nav.about">About</a><a href="index.html#work" data-i18n="nav.work">Our Work</a><a href="index.html#contact" data-i18n="nav.contact">Be in Touch</a></div>
   </footer>
-  <script src="script.js"></script>
+  <script src="i18n.js?v=verses"></script>
+  <script src="script.js?v=verses"></script>
 </body>
 </html>

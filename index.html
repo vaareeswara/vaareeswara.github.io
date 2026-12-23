@@ -8,8 +8,8 @@
   <link rel="icon" type="image/png" href="logos/vaareeswara-logo-telugu-gold.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=photo-top">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600&family=Noto+Sans+Telugu:wght@400;500;600&family=Noto+Serif+Telugu:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=verses">
 </head>
 <body>
   <header class="site-header" id="top">
@@ -21,19 +21,23 @@
       <span></span><span></span><span></span>
     </button>
     <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
-      <a class="active" href="#top">Home</a>
-      <a href="#about">About</a>
+      <a class="active" href="#top" data-i18n="nav.home">Home</a>
+      <a href="#about" data-i18n="nav.about">About</a>
       <details class="nav-dropdown">
-        <summary>Trust Members</summary>
+        <summary data-i18n="nav.members">Trust Members</summary>
         <div class="nav-dropdown-menu">
-          <a href="index.html#trust-members">Trust Members</a>
-          <a href="index.html#supporting-team">Supporting Team</a>
+          <a href="index.html#trust-members" data-i18n="nav.members">Trust Members</a>
+          <a href="index.html#supporting-team" data-i18n="nav.team">Supporting Team</a>
         </div>
       </details>
-      <a href="index.html#work">Our Work</a>
-      <a href="index.html#events">Events</a>
-      <a href="index.html#contact">Be in Touch</a>
+      <a href="index.html#work" data-i18n="nav.work">Our Work</a>
+      <a href="index.html#events" data-i18n="nav.events">Events</a>
+      <a href="index.html#contact" data-i18n="nav.contact">Be in Touch</a>
     </nav>
+    <div class="lang-switch" role="group" aria-label="Language / భాష">
+      <button type="button" data-lang="en" lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="te" lang="te" aria-pressed="false">తెలుగు</button>
+    </div>
   </header>
 
   <main>
@@ -41,33 +45,33 @@
       <div class="hero-image" role="img" aria-label="Devotional lamp glowing at a temple"></div>
       <div class="hero-shade"></div>
       <div class="hero-copy">
-        <p class="eyebrow"><span></span> Serving with faith & purpose</p>
-        <h1 id="hero-title">A sacred path to<br><em>serve humanity.</em></h1>
-        <p class="hero-lead">Rooted in timeless values, we create pathways for spiritual growth, compassionate service, and lasting community wellbeing.</p>
+        <p class="eyebrow" data-i18n="hero.eyebrow"><span></span> Serving with faith & purpose</p>
+        <h1 id="hero-title" data-i18n="hero.title">A sacred path to<br><em>serve humanity.</em></h1>
+        <p class="hero-lead" data-i18n="hero.lead">Rooted in timeless values, we create pathways for spiritual growth, compassionate service, and lasting community wellbeing.</p>
       </div>
       <aside class="home-activities" id="home-initiatives" aria-labelledby="home-initiatives-title">
-        <h2 id="home-initiatives-title">Service through action</h2>
+        <h2 id="home-initiatives-title" data-i18n="initiatives.title">Service through action</h2>
         <div class="work-carousel" aria-roledescription="carousel">
           <div class="work-track" id="work-track" tabindex="0" aria-label="Home initiatives">
             <article class="work-slide" aria-roledescription="slide">
               <img class="work-slide-image work-slide-banner" src="Photos/renovation-of-temples.jpg" alt="Illustration of workers on scaffolding restoring a temple tower, with lamps and a rangoli in the courtyard" width="1280" height="720">
-              <h3>Renovation of Temples</h3>
+              <h3 data-i18n="work.temples">Renovation of Temples</h3>
             </article>
             <article class="work-slide" aria-roledescription="slide">
               <img class="work-slide-image work-slide-banner" src="Photos/renovation-of-ponds.jpg" alt="Illustration of villagers clearing a dry temple pond beside a restored pond with lotuses and a shrine" width="1280" height="720" loading="lazy">
-              <h3>Renovation of Ponds</h3>
+              <h3 data-i18n="work.ponds">Renovation of Ponds</h3>
             </article>
             <article class="work-slide" aria-roledescription="slide">
               <img class="work-slide-image work-slide-banner" src="Photos/daily-pooja-processes.jpg" alt="Illustration of people learning the steps of pooja at a temple: abhishekam, pushpam, dhoopam, deepam, naivedyam and aarti" width="1280" height="720" loading="lazy">
-              <h3>Conducting Free Sessions on “Daily Pooja Processes”</h3>
+              <h3 data-i18n="work.pooja">Conducting Free Sessions on “Daily Pooja Processes”</h3>
             </article>
             <article class="work-slide" aria-roledescription="slide">
               <img class="work-slide-image" src="Photos/Yoga%20Wellness_%20Sunrise%20to%20Serenity.png" alt="Yoga wellness guide featuring poses, breathing exercises, meditation and a daily yoga routine" loading="lazy">
-              <h3>Free Yoga Sessions</h3>
+              <h3 data-i18n="work.yoga">Free Yoga Sessions</h3>
             </article>
             <article class="work-slide" aria-roledescription="slide">
               <img class="work-slide-image work-slide-banner" src="Photos/helping-hands-free-education.jpg" alt="Children seated on a mat with slates, rulers and pencils" width="1280" height="720" loading="lazy">
-              <h3>Helping Hands for Free Education</h3>
+              <h3 data-i18n="work.education">Helping Hands for Free Education</h3>
             </article>
           </div>
           <div class="work-controls" aria-label="Carousel controls">
@@ -79,101 +83,101 @@
     </section>
 
     <section class="home-about section" id="about">
-      <p class="eyebrow dark"><span></span> About Us</p>
-      <h2>Our roots. Our strength.<br>Our duty.</h2>
-      <p>Vaareeswara Aadhyatmika Trust exists to protect our culture and rituals, and to pass them on, alive and meaningful, to the generations that follow.</p>
-      <a class="text-arrow" href="about.html">Read our full story <span>→</span></a>
+      <p class="eyebrow dark" data-i18n="about.eyebrow"><span></span> About Us</p>
+      <h2 data-i18n="about.title">Our roots. Our strength.<br>Our duty.</h2>
+      <p data-i18n="about.summary">Vaareeswara Aadhyatmika Trust exists to protect our culture and rituals, and to pass them on, alive and meaningful, to the generations that follow.</p>
+      <a class="text-arrow" href="about.html" data-i18n="about.more">Read our full story <span>→</span></a>
     </section>
 
     <section class="our-work section" id="work">
       <div class="our-work-heading">
-        <p class="eyebrow dark"><span></span> Our Work</p>
-        <h2>Seva in action.</h2>
+        <p class="eyebrow dark" data-i18n="work.eyebrow"><span></span> Our Work</p>
+        <h2 data-i18n="work.title">Seva in action.</h2>
       </div>
       <article class="our-work-item">
         <video class="our-work-video" controls playsinline preload="metadata" aria-label="Video: Renovation of Temples">
           <source src="Videos/Renovation%20of%20Temples.mp4#t=0.1" type="video/mp4">
           Your browser does not support video playback.
         </video>
-        <h3>Renovation of Temples</h3>
-        <p>Cleaning is in Progress @Gunti Ganga</p>
+        <h3 data-i18n="work.temples">Renovation of Temples</h3>
+        <p data-i18n="work.caption">Cleaning is in Progress @Gunti Ganga</p>
       </article>
     </section>
 
     <section class="members-section section" id="trust-members">
       <div class="members-heading">
-        <p class="eyebrow dark"><span></span> Trust Members</p>
-        <h2>Our Trustees</h2>
+        <p class="eyebrow dark" data-i18n="members.eyebrow"><span></span> Trust Members</p>
+        <h2 data-i18n="members.title">Our Trustees</h2>
       </div>
       <div class="members-grid">
         <article class="member-profile">
-          <img class="member-photo" src="Photos/Maram%20Nagarjuna%20Reddy.jpeg?v=2" alt="Portrait of Maram Nagarjuna Reddy" loading="lazy">
+          <img class="member-photo" src="Photos/Maram%20Nagarjuna%20Reddy.jpeg?v=3" alt="Portrait of Maram Nagarjuna Reddy" loading="lazy">
           <h3>Maram Nagarjuna Reddy</h3>
-          <p>Managing Trustee</p>
+          <p data-i18n="role.managingTrustee">Managing Trustee</p>
         </article>
         <article class="member-profile">
           <img class="member-photo" src="Photos/Maram%20JayaRami%20Reddy.png?v=2" alt="Portrait of Maram JayaRami Reddy" loading="lazy">
           <h3>Maram JayaRami Reddy</h3>
-          <p>Treasurer</p>
+          <p data-i18n="role.treasurer">Treasurer</p>
         </article>
         <article class="member-profile">
           <div class="member-photo" role="img" aria-label="Photo">Photo</div>
           <h3>Maram Brahma Reddy</h3>
-          <p>Work Incharge</p>
+          <p data-i18n="role.workIncharge">Work Incharge</p>
         </article>
         <article class="member-profile">
           <div class="member-photo" role="img" aria-label="Photo">Photo</div>
           <h3>Maram Peddi Reddy</h3>
-          <p>Member</p>
+          <p data-i18n="role.member">Member</p>
         </article>
         <article class="member-profile">
           <img class="member-photo" src="Photos/Maram%20Mallikarjuna%20Reddy.jpeg" alt="Portrait of Maram Mallikarjuna Reddy" loading="lazy">
           <h3>Maram Mallikarjuna Reddy</h3>
-          <p>IT and Social Media</p>
+          <p data-i18n="role.itSocial">IT and Social Media</p>
         </article>
       </div>
     </section>
 
     <section class="members-section section" id="supporting-team">
       <div class="members-heading">
-        <p class="eyebrow dark"><span></span> Supporting Team</p>
-        <h2>Our Supporting Team</h2>
+        <p class="eyebrow dark" data-i18n="team.eyebrow"><span></span> Supporting Team</p>
+        <h2 data-i18n="team.title">Our Supporting Team</h2>
       </div>
       <div class="members-grid">
         <article class="member-profile">
           <img class="member-photo" src="Photos/Maram%20Rajasekar%20Reddy.jpeg" alt="Portrait of Maram Rajasekhara Reddy" loading="lazy">
           <h3>Maram Rajasekhara Reddy</h3>
-          <p>Construction</p>
+          <p data-i18n="role.construction">Construction</p>
         </article>
         <article class="member-profile">
           <img class="member-photo" src="Photos/Medagam%20Chandrasekara%20Reddy.jpeg" alt="Portrait of Medagam Chandrasekhara Reddy" loading="lazy">
           <h3>Medagam Chandrasekhara Reddy</h3>
-          <p>Revenue</p>
+          <p data-i18n="role.revenue">Revenue</p>
         </article>
         <article class="member-profile">
           <img class="member-photo" src="Photos/Maram%20Jagadeeswari.jpeg" alt="Portrait of Maram Jagadeeswari" loading="lazy">
           <h3>Maram Jagadeeswari</h3>
-          <p>Design and Decoration</p>
+          <p data-i18n="role.design">Design and Decoration</p>
         </article>
         <article class="member-profile">
           <img class="member-photo" src="Photos/Maram%20Anuradha.png?v=2" alt="Portrait of Maram Anuradha" loading="lazy">
           <h3>Maram Anuradha</h3>
-          <p>Interior</p>
+          <p data-i18n="role.interior">Interior</p>
         </article>
         <article class="member-profile">
           <img class="member-photo" src="Photos/Maram%20Rajani.png?v=2" alt="Portrait of Maram Rajani" loading="lazy">
           <h3>Maram Rajani</h3>
-          <p>Accounts</p>
+          <p data-i18n="role.accounts">Accounts</p>
         </article>
         <article class="member-profile">
           <img class="member-photo" src="Photos/Maram%20Jyothi.jpeg" alt="Portrait of Maram Jyothi" loading="lazy">
           <h3>Maram Jyothi</h3>
-          <p>Design and Decoration</p>
+          <p data-i18n="role.design">Design and Decoration</p>
         </article>
         <article class="member-profile">
           <img class="member-photo" src="Photos/Kypu%20Venkateswara%20Reddy.png?v=2" alt="Portrait of Kypu Venkateswara Reddy" loading="lazy">
           <h3>Kypu Venkateswara Reddy</h3>
-          <p>Civil Engineer</p>
+          <p data-i18n="role.civilEngineer">Civil Engineer</p>
         </article>
         <article class="member-profile">
           <img class="member-photo" src="Photos/Idamakanti%20Gurava%20Reddy.jpg" alt="Portrait of Idamakanti Gurava Reddy" loading="lazy">
@@ -183,16 +187,15 @@
     </section>
 
     <section class="coming-soon section" id="events">
-      <p class="eyebrow dark"><span></span> Events</p>
-      <h2>Coming Soon</h2>
+      <p class="eyebrow dark" data-i18n="events.eyebrow"><span></span> Events</p>
+      <h2 data-i18n="events.soon">Coming Soon</h2>
     </section>
 
     <section class="contact-section section" id="contact">
-      <p class="eyebrow dark"><span></span> Be in Touch</p>
-      <h2>We’d love to hear from you.</h2>
+      <p class="eyebrow dark" data-i18n="contact.eyebrow"><span></span> Be in Touch</p>
       <div class="contact-actions">
-        <a class="button button-gold" href="mailto:vaareeswara@gmail.com">Write an email <span>→</span></a>
-        <a class="button button-outline" href="https://www.facebook.com/profile.php?id=61597868672564" target="_blank" rel="noopener noreferrer">Facebook <span>↗</span></a>
+        <a class="button button-gold" href="mailto:vaareeswara@gmail.com" data-i18n="contact.email">Write an email <span>→</span></a>
+        <a class="button button-outline" href="https://www.facebook.com/profile.php?id=61597868672564" target="_blank" rel="noopener noreferrer" data-i18n="contact.facebook">Facebook <span>↗</span></a>
       </div>
     </section>
   </main>
@@ -202,9 +205,10 @@
       <span class="brand-mark" aria-hidden="true"><img src="logos/vaareeswara-logo-telugu-gold.png" alt=""></span>
       <span class="brand-name">Vaareeswara</span>
     </a>
-    <p>Spirituality · Seva · Community</p>
-    <div class="footer-links"><a href="about.html">About</a><a href="index.html#work">Our Work</a><a href="index.html#contact">Be in Touch</a></div>
+    <p data-i18n="footer.tagline">Spirituality · Seva · Community</p>
+    <div class="footer-links"><a href="about.html" data-i18n="nav.about">About</a><a href="index.html#work" data-i18n="nav.work">Our Work</a><a href="index.html#contact" data-i18n="nav.contact">Be in Touch</a></div>
   </footer>
-  <script src="script.js?v=photo-top"></script>
+  <script src="i18n.js?v=verses"></script>
+  <script src="script.js?v=verses"></script>
 </body>
 </html>
