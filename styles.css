@@ -115,6 +115,13 @@ footer > p { color: #777165; font-family: "Cormorant Garamond", serif; }
 .home-activities { position: relative; z-index: 2; align-self: center; width: 100%; padding: 22px; background: transparent; }
 .home-activities > h2 { margin: 0 0 20px; font-family: "Cormorant Garamond", serif; font-size: 34px; line-height: 1; }
 .home-activities .work-photo-placeholder { aspect-ratio: 16 / 9; }
+.yoga-wellness { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); align-items: center; gap: 6%; border-top: 1px solid #eeeeee; background: #fff; }
+.yoga-copy { max-width: 470px; }
+.yoga-copy h2 { margin-top: 18px; }
+.yoga-copy .yoga-service { margin: 14px 0 0; font-family: "Cormorant Garamond", serif; font-size: 25px; line-height: 1.2; }
+.yoga-copy > p:not(.eyebrow) { color: #5e594e; line-height: 1.7; }
+.yoga-copy .yoga-tagline { margin: 14px 0; color: #806729; font-family: "Cormorant Garamond", serif; font-size: 29px; line-height: 1.15; }
+.yoga-image { display: block; width: 100%; max-height: 480px; object-fit: contain; object-position: center; }
 .work-carousel { min-width: 0; }
 .work-track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
 .work-track::-webkit-scrollbar { display: none; }
@@ -168,6 +175,9 @@ footer > p { color: #777165; font-family: "Cormorant Garamond", serif; }
   .hero { height: auto; min-height: 0; max-height: none; display: flex; flex-direction: column; align-items: stretch; padding: 112px 0 48px; }
   .hero-copy { width: 86%; margin: 0 auto; padding-top: 16px; }
   .home-activities { width: 86%; margin: 34px auto 0; }
+  .yoga-wellness { grid-template-columns: 1fr; gap: 26px; }
+  .yoga-copy { max-width: none; }
+  .yoga-image { max-height: 440px; }
   .hero h1 { font-size: 64px; }
   .hero-footer { width: 70%; }
   .section { padding: 82px 7%; }
@@ -194,6 +204,10 @@ footer > p { color: #777165; font-family: "Cormorant Garamond", serif; }
   .hero-copy { width: 88%; }
   .home-activities { width: 88%; padding: 18px; }
   .home-activities > h2 { font-size: 30px; }
+  .yoga-copy h2 { font-size: 42px; }
+  .yoga-copy .yoga-service { font-size: 22px; }
+  .yoga-copy .yoga-tagline { font-size: 24px; }
+  .yoga-image { max-height: none; }
   .hero h1 { font-size: 52px; }
   .hero-lead { font-size: 17px; }
   .hero-actions { align-items: flex-start; flex-direction: column; gap: 18px; }
