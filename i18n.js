@@ -37,9 +37,7 @@
       'work.title': 'కార్యరూపంలో సేవ.',
       'work.caption': 'గుంటి గంగ వద్ద కోనేరు పునరుద్ధరణ',
       'members.eyebrow': '<span></span> ట్రస్ట్ సభ్యులు',
-      'members.title': 'మా ధర్మకర్తలు',
-      'team.eyebrow': '<span></span> సహాయక బృందం',
-      'team.title': 'మా సహాయక బృందం',
+      'team.eyebrow': '<span></span> మా బృందం',
       // Member names
       'name.nagarjunaReddy': 'మారం నాగార్జున రెడ్డి',
       'name.jayaramiReddy': 'మారం జయరామి రెడ్డి',
