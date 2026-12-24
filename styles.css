@@ -331,3 +331,9 @@ html[lang="te"] .about-content .about-closing { font-size: 21px; line-height: 1.
 .members-heading .eyebrow.dark span { width: 54px; height: 2px; }
 html[lang="te"] .members-heading .eyebrow.dark { font-size: 30px; letter-spacing: .02em; }
 @media (max-width: 620px) { .members-heading .eyebrow.dark { font-size: 22px; } }
+
+/* Hero: the moral-values sentence is the page title, set large. */
+.hero h1.hero-lead { max-width: 640px; margin: 26px auto 0; font-size: clamp(30px, 2.6vw, 40px); font-weight: 500; line-height: 1.35; letter-spacing: 0; color: #3f3b33; }
+html[lang="te"] .hero h1.hero-lead { font-size: clamp(24px, 2.1vw, 32px); line-height: 1.6; }
+@media (max-width: 900px) { .hero h1.hero-lead { font-size: 28px; } html[lang="te"] .hero h1.hero-lead { font-size: 23px; } }
+@media (max-width: 620px) { .hero h1.hero-lead { font-size: 24px; } html[lang="te"] .hero h1.hero-lead { font-size: 20px; } }
