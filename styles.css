@@ -320,10 +320,11 @@ html[lang="te"] .about-content .about-closing { font-size: 21px; line-height: 1.
 }
 
 /* Supporting Team: every member visible at once, five equal columns (two rows of five). */
-#supporting-team .members-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 32px 20px; overflow: visible; padding-bottom: 0; scroll-snap-type: none; }
+/* Cards are the same width as the Trustees cards (.member-profile flex-basis), with the same gap. */
+#supporting-team .members-grid { display: grid; grid-template-columns: repeat(5, clamp(170px, 16vw, 205px)); gap: 32px 20px; overflow: visible; padding-bottom: 0; scroll-snap-type: none; }
 #supporting-team .member-profile { flex: none; }
-@media (max-width: 900px) { #supporting-team .members-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-@media (max-width: 620px) { #supporting-team .members-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 14px; } }
+@media (max-width: 1240px) { #supporting-team .members-grid { grid-template-columns: repeat(auto-fill, clamp(170px, 16vw, 205px)); } }
+@media (max-width: 620px) { #supporting-team .members-grid { grid-template-columns: repeat(2, minmax(0, 170px)); gap: 24px 14px; } }
 .our-work-video + p { margin-top: 14px; }
 
 /* Trust Members and Our Team: the label is the section title, so it is set large and bold. */
