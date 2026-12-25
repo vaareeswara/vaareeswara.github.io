@@ -7,6 +7,7 @@
   const translations = {
     te: {
       // Navigation and footer
+      'brand.name': 'వారీశ్వర <span>ఆధ్యాత్మిక ట్రస్ట్</span>',
       'nav.home': 'హోమ్',
       'nav.about': 'మా గురించి',
       'nav.members': 'ట్రస్ట్ సభ్యులు',
@@ -19,7 +20,7 @@
 
       // Home: hero and carousel
       'hero.eyebrow': '<span></span> విశ్వాసంతో, లక్ష్యంతో సేవ',
-      'hero.lead': 'మన ప్రయాణంలో ఆధ్యాత్మిక వికాసానికి, బాధ్యతాయుతమైన సేవకు, సమాజ శ్రేయస్సుకు మార్గాలను ఏర్పరుస్తున్నాము.',
+      'hero.lead': 'మన జీవన ప్రయాణంలో ఆధ్యాత్మిక వికాసానికి, బాధ్యతాయుతమైన సేవకు, సమాజ శ్రేయస్సుకు మార్గాలను ఏర్పరుస్తున్నాము.',
       'initiatives.title': 'ఆచరణలో సేవ',
       'work.temples': 'ఆలయాల పునరుద్ధరణ',
       'work.ponds': 'చెరువుల పునరుద్ధరణ',
@@ -60,7 +61,7 @@
       'role.itSocial': 'ఐటీ & సోషల్ మీడియా',
       'role.construction': 'నిర్మాణం',
       'role.revenue': 'రెవెన్యూ',
-      'role.design': 'డిజైన్ & అలంకరణ',
+      'role.eventOrganizer': 'కార్యక్రమ నిర్వాహకురాలు',
       'role.interior': 'ఇంటీరియర్',
       'role.coTreasurer': 'సహ కోశాధికారి',
       'role.civilEngineer': 'సివిల్ ఇంజనీర్',

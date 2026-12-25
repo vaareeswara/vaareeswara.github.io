@@ -338,3 +338,21 @@ html[lang="te"] .members-heading .eyebrow.dark { font-size: 30px; letter-spacing
 html[lang="te"] .hero h1.hero-lead { font-size: clamp(24px, 2.1vw, 32px); line-height: 1.6; }
 @media (max-width: 900px) { .hero h1.hero-lead { font-size: 28px; } html[lang="te"] .hero h1.hero-lead { font-size: 23px; } }
 @media (max-width: 620px) { .hero h1.hero-lead { font-size: 24px; } html[lang="te"] .hero h1.hero-lead { font-size: 20px; } }
+
+/* Trust name in Telugu: Telugu script has no capitals, so drop the wide caps spacing. */
+html[lang="te"] .brand-name { font-size: 28px; }
+html[lang="te"] .brand-name span { margin-top: 6px; font-size: 14px; letter-spacing: .02em; }
+@media (max-width: 1240px) { html[lang="te"] .brand-name { font-size: 24px; } html[lang="te"] .brand-name span { font-size: 13px; } }
+@media (max-width: 900px) { html[lang="te"] .brand-name { font-size: 20px; } html[lang="te"] .brand-name span { font-size: 12px; } }
+@media (max-width: 620px) { html[lang="te"] .brand-name { font-size: 16px; } html[lang="te"] .brand-name span { margin-top: 4px; font-size: 10px; } }
+
+/* Header menu: bold and larger. */
+.main-nav { gap: 24px; font-size: 15px; font-weight: 700; }
+.main-nav a, .nav-dropdown summary { opacity: .86; }
+html[lang="te"] .main-nav { gap: 22px; font-size: 15px; }
+@media (min-width: 1401px) and (max-width: 1540px) { .main-nav { gap: 16px; } html[lang="te"] .main-nav { gap: 18px; } }
+@media (max-width: 1400px) {
+  .main-nav { font-size: 26px; gap: 28px; }
+  html[lang="te"] .main-nav { font-size: 24px; gap: 26px; }
+  .nav-dropdown-menu a { font-size: 19px; font-weight: 600; }
+}
