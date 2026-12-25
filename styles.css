@@ -364,3 +364,8 @@ html[lang="te"] .about-content p { font-size: 18px; line-height: 1.85; }
 
 /* About page: the trust's name in the opening sentence stands out. */
 .about-purpose .trust-name { color: #806729; font-size: 1.18em; font-weight: 700; }
+
+/* Footer tagline: larger and bold. */
+footer > p { color: #806729; font-size: 25px; font-weight: 700; letter-spacing: .02em; }
+html[lang="te"] footer > p { font-size: 21px; }
+@media (max-width: 1240px) { footer > p { font-size: 21px; } html[lang="te"] footer > p { font-size: 18px; } }
