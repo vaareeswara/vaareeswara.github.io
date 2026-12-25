@@ -32,6 +32,23 @@ nav.querySelectorAll('a').forEach((link) => {
     menuToggle.setAttribute('aria-expanded', 'false');
     menuToggle.setAttribute('aria-label', 'Open menu');
     document.body.classList.remove('menu-open');
+    link.closest('details')?.removeAttribute('open');
+  });
+});
+
+// The Trust Members dropdown also closes on a click elsewhere on the page or on Escape.
+const navDropdowns = [...document.querySelectorAll('.nav-dropdown')];
+document.addEventListener('click', (event) => {
+  navDropdowns.forEach((dropdown) => {
+    if (dropdown.open && !dropdown.contains(event.target)) dropdown.removeAttribute('open');
+  });
+});
+document.addEventListener('keydown', (event) => {
+  if (event.key !== 'Escape') return;
+  navDropdowns.forEach((dropdown) => {
+    if (!dropdown.open) return;
+    dropdown.removeAttribute('open');
+    dropdown.querySelector('summary')?.focus();
   });
 });
 
